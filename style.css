@@ -1,0 +1,87 @@
+
+body{
+    height: 100vh;
+}
+.head1{
+    color:#fafafa;
+    font-size: 70px;
+    font-family:  "Righteous", sans-serif;
+}
+.navlogo{
+    font-weight: 700;
+    font-family: "Righteous", sans-serif ;
+    font-size: 40px;
+    margin: -10px;
+    margin-left: 10px;
+}
+.navlogo0{
+    color: #BCFF04;
+}
+.navlogo1{
+    font-weight: 200;
+    font-size: 20px;
+}
+.fit{
+    color:  #BCFF04;
+}
+.btnn{
+        font-family:  "Righteous", sans-serif; 
+        width: 100px;
+        height: 40px;
+}
+.btn1{
+    display: flex;
+    width: 180px;
+    height: 50px;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    margin-top: 250px;
+    z-index: 1;
+    margin-top: 250px;
+    margin-left: 850px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.img11{
+position: relative;}
+/* .BMI{
+    font-family: "Saira", sans-serif;
+    font-weight: 800;
+    font-size: large;
+    margin-top: 200px;
+    margin-left: ;
+} */
+ .large{
+    position: absolute;
+    font-size: 200px;
+    margin-top: 30px;
+    color: #BCFF04;
+    font-family:"Righteous", sans-serif ;
+ }
+.checkbtn{
+    margin-left: 120px;
+    margin-top: 60px;
+}
+.image22{
+    position: absolute;
+}
+.result{
+    position: relative;
+    margin-top: 80px;
+    margin-left: 50px;
+    padding-right: 50px;
+    color: #BCFF04;
+    z-index: 1;
+    font-family:"Righteous", sans-serif  ;
+}
+.headerbmi{
+    font-family:"Righteous", sans-serif ;
+}
+.resultbox{
+    border: 6px solid #BCFF04;   /* bold green border */
+  border-radius: 12px;
+  padding: 10px;
+  display: inline-block;
+  color: #BCFF04;
+  background: rgba(0, 0, 0, 0.6);
+}
